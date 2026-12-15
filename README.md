@@ -1,6 +1,6 @@
 # symfony-data-sync-ds
 
-Version: 3.0.41
+Version: 3.0.42
 
 Design-system screens to review and apply symfony-data-sync plans
 
