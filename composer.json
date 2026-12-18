@@ -3,7 +3,7 @@
   "description": "Design-system screens to review and apply symfony-data-sync plans",
   "type": "library",
   "license": "MIT",
-  "version": "3.0.45",
+  "version": "3.0.46",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyDataSyncDs\\": "src/"
@@ -23,7 +23,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-api": ">=26.0.0",
-    "wexample/symfony-data-sync": ">=3.2.0",
+    "wexample/symfony-data-sync": ">=3.3.0",
     "wexample/symfony-design-system": ">=61.0.0",
     "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-loader": ">=37.0.0"
