@@ -1,6 +1,6 @@
 # symfony-data-sync-ds
 
-Version: 4.0.3
+Version: 4.0.4
 
 Design-system screens to review and apply symfony-data-sync plans
 
